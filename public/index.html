@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Blood Reserves</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="container">
+      <h1>Hospital Blood Reserves</h1>
+      <p>Enter a blood type (A+, A-, B+, B-, AB+, AB-, O+, O-)</p>
+      <div class="form">
+        <label for="bloodSelect" class="sr-only">Blood type</label>
+        <select id="bloodSelect">
+          <option value="">-- Select blood type --</option>
+          <option value="A+">A+</option>
+          <option value="A-">A-</option>
+          <option value="B+">B+</option>
+          <option value="B-">B-</option>
+          <option value="AB+">AB+</option>
+          <option value="AB-">AB-</option>
+          <option value="O+">O+</option>
+          <option value="O-">O-</option>
+        </select>
+        <button id="checkBtn">Check</button>
+      </div>
+      <div id="result" class="result"></div>
+      <footer>Data provided by hospital API</footer>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
